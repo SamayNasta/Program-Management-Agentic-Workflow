@@ -1,0 +1,14 @@
+# Secrets
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Generated RAG artifacts
+chunks-*.csv
+embeddings-*.csv
+
+# OS files
+.DS_Store
